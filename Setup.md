@@ -11,7 +11,8 @@
 ## Default image path
 Setting the default image path enables setting mesh textures via name only and is fully optional. The path expects you to select the textures folder in your games installation.
 
-```armada/
+```
+armada/
 ├─ SOD/
 ├─ textures/
    ├─ rgb/
