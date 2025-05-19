@@ -35,7 +35,7 @@ Creating a new armada material is as easy as clicking the Make new material butt
 If the current mesh has no mesh texture set and the material you are converting to an armada material has an image node with an image, it will automatically set the mesh texture in the mesh node. The first found image in the material will be used.
 ![grafik](https://github.com/user-attachments/assets/e5dffdc4-e48a-4f97-b470-454d40838ba4)
 
-You can rename the armada material from the material UI. You should always apply the name change afterwards with the checkmark button next to it.
+You can rename the armada material from the material UI. You should always apply the name change afterwards with the checkmark button next to it. **Don't change the blender material name manually every after creating an armada material.**
 
 Change the ambient, diffuse and specular color and specular power to your liking. The lighting model will change how the material will look.
 
