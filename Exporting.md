@@ -7,6 +7,7 @@
 - Your damage nodes (either meshes or emitters) are parented to the correct damage node (like borg structures are parented to root->Damage->Borg)
 - Sprite nodes are marked as sprite node
 - Emitter nodes are marked as emitter node and have the correct emitter value set
+- There are helper functions in the UI to help with parenting multiple objects easily
 
 Best practices:
 - All geometry is parented to the "Geometry" node under "root" (except for lods, these need LOD1, LOD2 nodes under the "Geometry" node)
@@ -53,7 +54,7 @@ When using lighting model 1 or 2, mesh shading becomes important. You can automa
 
 ## Animations
 
-Animations in Armada I and II are limited to translation animations. Armada II can also animate uniform scaling. The exporter will use an average of the scale if the user used ununiform scales. Make sure your animated node has the correct export settings set.
+Animations in Armada I and II are limited to translation animations. Armada II can also animate uniform scaling. The exporter will use an average of the scale if the user used non-uniform scales. Make sure your animated node has the correct export settings set. Make sure you parent your nodes to the hierarchy before you start animating them.
 
 ![grafik](https://github.com/user-attachments/assets/d642faea-366c-4123-9947-102c248ea23d)
 
