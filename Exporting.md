@@ -36,7 +36,7 @@ Creating a new armada material is as easy as clicking the Make new material butt
 If the current mesh has no mesh texture set and the material you are converting to an armada material has an image node with an image, it will automatically set the mesh texture in the mesh node. The first found image in the material will be used.
 ![grafik](https://github.com/user-attachments/assets/e5dffdc4-e48a-4f97-b470-454d40838ba4)
 
-You can rename the armada material from the material UI. You should always apply the name change afterwards with the checkmark button next to it. **Don't change the blender material name manually every after creating an armada material.**
+You can rename the armada material from the material UI. You should always apply the name change afterwards with the checkmark button next to it. **Don't change the blender material name manually ever after creating an armada material. Use the addon material buttons like the checkmark button in the material UI or the update materials button in the ST:Armada tab in the viewport.**
 
 Change the ambient, diffuse and specular color and specular power to your liking. The lighting model will change how the material will look.
 
@@ -51,6 +51,30 @@ Reusing an existing armada material on another mesh is as easy as selecting a bl
 ### Mesh shading
 
 When using lighting model 1 or 2, mesh shading becomes important. You can automatically set the shading via shade smooth by angle or shade smooth. Setting hard edges manually in edit mode also works as expected. Some normals shading features of blender aren't supported in the engine of Armada I and II. Like all custom vertex normals are unsupported as the file format doesn't store vertex normals. So, a "Weighted Normal" modifier unfortunately won't do anything in the armada games. Same as setting normals from faces in edit mode.
+
+## Adding Nodes
+
+There's two object types that are concidered nodes on export. Empties can be used for null, sprite or emitter nodes. The type of empty is irrelevant, use what you like best. Per default, a empty is a null node. Mesh objects are always concidered to be a mesh node.
+
+![grafik](https://github.com/user-attachments/assets/ae403c24-4cdc-4ab2-b8c1-c7533f61cb10)
+
+Changing the node type is as easy as clicking the Make Sprite, Make Emitter, Make Null buttons in the ST:Armada tab.
+
+![grafik](https://github.com/user-attachments/assets/e2480db7-6229-49cc-a9d6-a8ca1a656faf)
+
+Parenting can be easily done via the "Parent to ..." buttons. You can select multiple blender objects at once for parenting.
+
+![grafik](https://github.com/user-attachments/assets/c9f94346-dfd4-4644-8429-578b9e469403)
+
+### Sprites and emitters
+
+It's recommended to create an asset library with sprites and emitters for an easy drag and drop workflow. Creating one automatically is documented [here](https://github.com/SomaZ/Blender_ST_Armada_Tools/wiki/Setup#asset-library). You can open the asset library at all times now and drag and drop emitters or sprites to your scene. Note: If you copy a blender object it will append a ".00x" to the object name. The exporter will automatically replace all "." with "_", so numerated sprites work out of the box, without renaming them.
+
+![grafik](https://github.com/user-attachments/assets/dc9367a6-dd73-49f5-8282-b36ddcb18804)
+
+### Hardpoints
+
+Just add empties, name them whatever you want, parent them to the Hardpoints node. Note that all dots in names are automatically replaced by underscores on export.
 
 ## Animations
 
