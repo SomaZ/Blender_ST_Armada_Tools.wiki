@@ -77,7 +77,7 @@ Basic structure:
 | Bumpmap | IDENTIFIER | only in SOD versions >= 1.93 and number of textures is 2 |
 | Bumptype | UINT32 | only in SOD versions >= 1.93 and number of textures is 2 |
 | Borg texture | IDENTIFIER | only in SOD versions >= 1.92 |
-| unknown flag | UINT16 | only in SOD versions >= 1.93 |
+| unknown flag | UINT16 | only in SOD versions >= 1.91 |
 | Number of vertices | UINT16 | |
 | Number of texture coordinates | UINT16 | |
 | Number of material groups | UINT16 | |
